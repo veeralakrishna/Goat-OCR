@@ -1,0 +1,19 @@
+{
+  "video": "Vid-2.mp4",
+  "goats": [
+    {
+      "goat_id": "68",
+      "track_ids": [
+        1
+      ],
+      "final_number": "68",
+      "candidate_number": "68",
+      "number_stability": 0.7857142857142857,
+      "number_observations": 5,
+      "first_frame": 0,
+      "last_frame": 142,
+      "frames_seen": 143,
+      "snapshot": "snapshots/goat_68.jpg"
+    }
+  ]
+}

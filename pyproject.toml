@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goat-framework"
+version = "0.1.0"
+description = "Goat detection + body-number & digital-scale weight OCR pipeline."
+requires-python = ">=3.9"
+readme = "README.md"
+dependencies = [
+    "ultralytics>=8.3.0",
+    "opencv-python>=4.9.0",
+    "numpy>=1.24",
+    "paddleocr>=2.7.0",
+    "paddlepaddle>=2.6.0",
+    "easyocr>=1.7.1",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "pillow>=10.0.0",
+    "tqdm>=4.66.0",
+]
+
+[project.scripts]
+goat-run = "goat_framework.scripts.run:main"
+goat-select-roi = "goat_framework.scripts.select_roi:main"
+
+[tool.setuptools.packages.find]
+include = ["goat_framework*"]

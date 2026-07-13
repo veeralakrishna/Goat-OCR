@@ -1,0 +1,13 @@
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+numpy>=1.24
+paddleocr>=2.7.0
+paddlepaddle>=2.6.0
+easyocr>=1.7.1
+torch>=2.1.0
+torchvision>=0.16.0
+pillow>=10.0.0
+tqdm>=4.66.0
+lap>=0.5.12
+openpyxl>=3.1.0
+pyyaml>=6.0
